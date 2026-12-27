@@ -50,7 +50,16 @@ I am an undergraduate pursuing a **BSc (Hons) in Artificial Intelligence** at th
 ### 📂 Repositories
 
 <!-- REPOS:START -->
-_Repositories will appear here automatically once the GitHub Action runs._
+| Repository | Description | Language | Updated |
+| :--- | :--- | :--- | :--- |
+| [NexLens](https://github.com/dasunjlk/NexLens) | NexLens is Context Aware visual Recognition Assistant. | Dart | Dec 27, 2026 |
+| [Unimate](https://github.com/B24-Techno-Titans/Unimate) | — | Python | Nov 05, 2026 |
+| [CodeCrew_Waypoint](https://github.com/inusha-thathsara/CodeCrew_Waypoint) | — | TypeScript | Oct 06, 2026 |
+| [chromate-metronomy](https://github.com/isirabhanuka/chromate-metronomy) | — | JavaScript | Aug 07, 2026 |
+| [MyMavenRepo](https://github.com/isirabhanuka/MyMavenRepo) | — | Java | Jul 20, 2026 |
+| [MySpringBootRepo](https://github.com/isirabhanuka/MySpringBootRepo) | — | Java | Jul 20, 2026 |
+| [b24-git-lab-session](https://github.com/isirabhanuka/b24-git-lab-session) | — | — | Jul 03, 2026 |
+| [dsa-cricket](https://github.com/makiladamsuka/dsa-cricket) | — | C | Mar 23, 2026 |
 <!-- REPOS:END -->
 
 ---
