@@ -47,6 +47,14 @@ I am an undergraduate pursuing a **BSc (Hons) in Artificial Intelligence** at th
 
 ---
 
+### 📂 Repositories
+
+<!-- REPOS:START -->
+_Repositories will appear here automatically once the GitHub Action runs._
+<!-- REPOS:END -->
+
+---
+
 ### 📊 GitHub Activity
 
 <div align="center">

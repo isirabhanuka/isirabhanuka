@@ -8,6 +8,7 @@ on:
   push:
     paths:
       - ".github/workflows/cards.yml"
+      - ".github/scripts/update_repos.py"
 
 jobs:
   build:
@@ -17,6 +18,18 @@ jobs:
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
+
+      - name: Update Repositories List in README
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
+        run: python3 .github/scripts/update_repos.py
+
+      - name: Commit Updated README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --staged --quiet || (git commit -m "Update repositories list in README" && git push)
 
       - name: Get GitHub Profile Summary Cards
         uses: vn7n24fzkq/github-profile-summary-cards@release
