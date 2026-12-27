@@ -51,7 +51,9 @@ I am an undergraduate pursuing a **BSc (Hons) in Artificial Intelligence** at th
 
 <div align="center">
 
-![Isira's GitHub Stats](https://github-stats-extended.vercel.app/api?username=isirabhanuka&show_icons=true&theme=github_dark&hide_border=true)
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=isirabhanuka&layout=compact&theme=github_dark&hide_border=true)
+![Profile Details](./profile-summary-card-output/github_dark/0-profile-details.svg)
+![GitHub Stats](./profile-summary-card-output/github_dark/3-stats.svg)
+![Repos per Language](./profile-summary-card-output/github_dark/1-repos-per-language.svg)
+![Most Commit Language](./profile-summary-card-output/github_dark/2-most-commit-language.svg)
 
 </div>
