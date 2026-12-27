@@ -43,8 +43,16 @@ def format_table(repos: list[dict]) -> str:
     for r in repos:
         name = r["name"]
         url = r["html_url"]
-        desc = (r.get("description") or "—").replace("|", "\\|").replace("\n", " ").strip()
-        lang = r.get("language") or "—"
+        lang = r.get("language") or "General"
+        raw_desc = (r.get("description") or "").replace("|", "\\|").replace("\n", " ").strip()
+        if raw_desc:
+            desc = raw_desc
+        elif r.get("topics"):
+            desc = "Topics: " + ", ".join(r["topics"][:4])
+        elif r.get("language"):
+            desc = f"{lang} project"
+        else:
+            desc = "Practice / coursework repository"
         updated = datetime.strptime(r["pushed_at"], "%Y-%m-%dT%H:%M:%SZ").strftime("%b %d, %Y")
         lines.append(f"| [{name}]({url}) | {desc} | {lang} | {updated} |")
     return "\n".join(lines)
