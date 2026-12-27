@@ -1,0 +1,57 @@
+<div align="center">
+
+# Hi, I'm Isira Bhanuka 👋
+
+**BSc (Hons) in Artificial Intelligence Undergraduate** · **University of Moratuwa**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isira-abhayawardhana-3323772a7)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jmisirawardhana@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/isirabhanuka)
+
+</div>
+
+---
+
+### 🧑‍💻 About Me
+
+I am an undergraduate pursuing a **BSc (Hons) in Artificial Intelligence** at the **University of Moratuwa**. I am passionate about machine learning, deep learning, and building practical mobile applications that bring AI models to end users.
+
+- 🎓 **Education:** BSc (Hons) in Artificial Intelligence — University of Moratuwa
+- 🧠 **Interests:** Machine Learning, Deep Learning, Computer Vision, AI-Powered Mobile Apps
+- 🌱 **Currently Exploring:** Building end-to-end ML models with PyTorch & TensorFlow and integrating them into Flutter apps
+- 🤝 **Open To:** Internships, research collaborations, and open-source projects
+
+---
+
+### 🛠️ Tech Stack
+
+**AI & Machine Learning**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+
+**Mobile & Software Development**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### 🎯 Current Focus
+
+- Building foundational **Machine Learning & Deep Learning** projects in **PyTorch** and **TensorFlow**
+- Creating cross-platform mobile interfaces with **Flutter**
+- Practicing clean code, version control, and reproducible experiments
+
+---
+
+### 📊 GitHub Activity
+
+<div align="center">
+
+![Isira's GitHub Stats](https://github-readme-stats.vercel.app/api?username=isirabhanuka&show_icons=true&theme=github_dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=isirabhanuka&layout=compact&theme=github_dark&hide_border=true)
+
+</div>
