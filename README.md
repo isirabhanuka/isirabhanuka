@@ -18,7 +18,7 @@ I am an undergraduate pursuing a **BSc (Hons) in Artificial Intelligence** at th
 
 - 🎓 **Education:** BSc (Hons) in Artificial Intelligence — University of Moratuwa
 - 🧠 **Interests:** Machine Learning, Deep Learning, Computer Vision, AI-Powered Mobile Apps
-- 🌱 **Currently Exploring:** Building end-to-end ML models with PyTorch & TensorFlow and integrating them into Flutter apps
+- 🌱 **Currently Exploring:** AI/ML fundamentals and modern software development
 - 🤝 **Open To:** Internships, research collaborations, and open-source projects
 
 ---
