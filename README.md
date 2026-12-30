@@ -52,7 +52,7 @@ I am an undergraduate pursuing a **BSc (Hons) in Artificial Intelligence** at th
 <!-- REPOS:START -->
 | Repository | Description | Language | Updated |
 | :--- | :--- | :--- | :--- |
-| [NexLens](https://github.com/dasunjlk/NexLens) | NexLens is Context Aware visual Recognition Assistant. | Dart | Dec 29, 2026 |
+| [NexLens](https://github.com/dasunjlk/NexLens) | NexLens is Context Aware visual Recognition Assistant. | Dart | Dec 30, 2026 |
 | [Unimate](https://github.com/B24-Techno-Titans/Unimate) | Python project | Python | Nov 05, 2026 |
 | [CodeCrew_Waypoint](https://github.com/inusha-thathsara/CodeCrew_Waypoint) | TypeScript project | TypeScript | Oct 06, 2026 |
 | [chromate-metronomy](https://github.com/isirabhanuka/chromate-metronomy) | JavaScript project | JavaScript | Aug 07, 2026 |
